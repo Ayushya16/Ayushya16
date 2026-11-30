@@ -10,7 +10,7 @@ Chemical Engineering undergrad at **BITS Pilani**. I build software for engineer
 | [**DWSIM Flash Separator Copilot**](https://github.com/Ayushya16/dwsim-flash-separator-copilot) · [demo](https://ayushya16.github.io/dwsim-flash-separator-copilot/) | Drives DWSIM headlessly through its .NET Automation API, plus a standalone Rachford-Rice VLE solver and tests that check mass/energy balances. | Python, DWSIM, pythonnet |
 | [**RMG Kinetics Backend**](https://github.com/Ayushya16/rmg-kinetics-backend) | FastAPI service that predicts Arrhenius parameters (log A, n, Ea) with RandomForest / XGBoost / neural-net models. | Python, FastAPI, XGBoost, TensorFlow |
 | [**Sports Engineering Telemetry**](https://github.com/Ayushya16/sports-engineering-telemetry) · [demo](https://ayushya16.github.io/sports-engineering-telemetry/) | Contactless facial-expression and optical vital-sign sensing to flag athlete fatigue and injury risk. | Python, computer vision |
-| [**Presentation Deck Design System**](https://github.com/Ayushya16/presentation-deck-design-system) | Design system and agent skill that AI agents use to build consulting-grade slide decks. | Markdown, Figma MCP |
+| [**Ayushya Design Repository**](https://github.com/Ayushya16/Ayushya-Design-Repository) | My design system for AI agents: consulting-grade decks and explainer videos, plus websites with scroll animation and Vercel shipping. | Markdown, Figma MCP, React |
 
 #### Toolbox
 Python · TypeScript · React · FastAPI · scikit-learn / XGBoost / TensorFlow · DWSIM · Figma
